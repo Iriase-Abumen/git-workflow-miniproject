@@ -70,6 +70,10 @@ Initial commits:
 | `d23decb` | Add introductory shell script |
 | `1b29d6b` | Add system information script |
 
+
+## EVIDENCE
+<img width="1000" height="1153" alt="Configuring Git identity" src="https://github.com/user-attachments/assets/9520727b-ab5c-4fdc-bda4-ac05c511ed40" />
+
 ## 2. Branching and Merging
 
 Feature branches were created to isolate development work from the main branch.
@@ -91,6 +95,9 @@ git merge feature/system-info
 
 This demonstrated how Git supports independent development and integration of features.
 
+## EVIDENCE
+<img width="1000" height="1153" alt="Branching and Isolation" src="https://github.com/user-attachments/assets/b4335888-9513-4e10-9da0-2e1e8ff43e84" />
+
 ## 3. Merge Conflict Resolution
 
 A deliberate merge conflict was created by modifying the same section of `README.md` independently on the `main` and `feature/conflict-demo` branches.
@@ -107,10 +114,15 @@ The conflict was resolved manually by:
 6. Committing the merge resolution.
 
 The resulting merge commit was:
+<img width="1000" height="1153" alt="Merging and conflict resolution 2" src="https://github.com/user-attachments/assets/35c5b6d1-0daa-4646-b7fa-24bd2b850c73" />
 
 `bd59b0b` — `merge: resolve README project status conflict`
 
 This exercise demonstrated how to identify, understand, and resolve conflicting changes during collaborative development.
+
+## EVIDENCE
+<img width="1000" height="1153" alt="Merging and conflict resolution 1" src="https://github.com/user-attachments/assets/38fc166f-c90a-4a98-b745-5531771f2b03" />
+
 
 ## 4. Remote Repository and GitHub Synchronisation
 
@@ -152,6 +164,11 @@ The exercise involved:
 
 The Pull Request was submitted for review. Its creation demonstrates the contribution workflow; it is not presented as a merged contribution.
 
+## EVIDENCE
+<img width="1000" height="1153" alt="forking" src="https://github.com/user-attachments/assets/3a0f862c-c321-4819-8454-9cd2875d7492" />
+<img width="1855" height="843" alt="Pull Request 1" src="https://github.com/user-attachments/assets/823fc1a8-6f32-47c8-854c-9b9e699ea71f" />
+
+
 ## 6. Repository Hygiene with .gitignore
 
 A `.gitignore` file was created to prevent temporary files, local configuration files, and unnecessary generated content from being tracked.
@@ -184,6 +201,9 @@ git check-ignore -v .env
 
 The test confirmed that Git correctly ignored the specified files and directories.
 
+## EVIDENCE
+<img width="1000" height="1153" alt="GITIGNORE" src="https://github.com/user-attachments/assets/f976ce9c-0255-4bb9-b3f3-714db93843bc" />
+
 ## 7. Versioning and Release Tagging
 
 An annotated Git tag was created to mark the first completed version of the project.
@@ -210,6 +230,8 @@ git remote -v
 git log --oneline --decorate
 git tag -n
 ```
+## EVIDENCE
+<img width="1000" height="1153" alt="Final" src="https://github.com/user-attachments/assets/a6639d72-a250-4471-8018-817ad31491e9" />
 
 These commands help verify that changes are committed, branches are maintained correctly, remote repositories are configured, and release tags are available.
 
