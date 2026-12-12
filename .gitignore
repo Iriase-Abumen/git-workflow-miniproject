@@ -1,0 +1,24 @@
+# Environment and sensitive configuration
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Python
+__pycache__/
+*.pyc
+
+# Node.js dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
