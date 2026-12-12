@@ -23,4 +23,4 @@ and collaboration workflows.
 
 ## Project Status
 
-This project is activly maintained on the main branch.
+This project is under active feature development.
