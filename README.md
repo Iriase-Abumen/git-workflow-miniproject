@@ -23,4 +23,4 @@ and collaboration workflows.
 
 ## Project Status
 
-This project is under active feature development.
+This project is being developed collaboratively by multiple contributors.
