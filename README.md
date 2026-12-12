@@ -23,4 +23,6 @@ and collaboration workflows.
 
 ## Project Status
 
-This project is maintained as an open-source learning project.
+
+This project is maintained as an open-source learning project and developed collaboratively by multiple contributors.
+
