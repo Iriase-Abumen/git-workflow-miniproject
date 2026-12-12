@@ -20,3 +20,7 @@ and collaboration workflows.
 - GitHub
 - Ubuntu Linux
 - Bash
+
+## Project Status
+
+This project is activly maintained on the main branch.
